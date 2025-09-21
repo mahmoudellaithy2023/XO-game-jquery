@@ -1,0 +1,79 @@
+body {
+  text-align: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  height: 100vh;
+}
+
+h2 {
+  margin: 10px 0 20px 0;
+  font-size: 32px;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 12px;
+
+  width: max-content;
+  padding: 15px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+}
+
+.cell {
+  width: 120px;
+  height: 120px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.85);
+  font-size: 52px;
+  font-weight: bold;
+  color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  transition: all 0.25s ease;
+}
+
+.cell:hover {
+  box-shadow: 0 8px 14px rgba(0, 0, 0, 0.35);
+}
+
+#status {
+  margin-top: 20px 0;
+  font-weight: bold;
+  font-size: 22px;
+  color: #ffeb3b;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+button {
+  padding: 12px 22px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff9800, #f44336);
+  color: #fff;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
+  transition: background 0.25s, transform 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ffa726, #ef5350);
+  transform: scale(1.08);
+}
